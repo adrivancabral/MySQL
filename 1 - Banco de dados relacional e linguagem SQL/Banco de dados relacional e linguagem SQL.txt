@@ -1,0 +1,45 @@
+1 - O que é um banco de dados?
+
+É um conjunto organizado de informações armazenadas de maneira estruturada, permitindo consultar, inserir, atualizar e excluir informações.
+
+
+2 - O que é um banco de dados relacional?
+
+É um modelo de banco de dados que organiza informações em tabelas que se relacionar entre si.
+Permite dividir informações em diferentes tabelas e estabelecer relações entre elas.
+
+
+3 - O que é um SGBD (Sistema Gerenciador de Banco de Dados)?
+
+É um software responsável por gerenciar os bancos de dados.
+Exemplo MySQL.
+
+- Banco de Dados: conjunto organizado de informações.
+- SGBD: software que gerencia essas informações.
+- MySQL: um exemplo de SGBD.
+
+4 - O que é SQL - Structured Query Language (Linguagem de consulta estruturada) ?
+
+É a linguagem utilizada para interagir com bancos de dados relacionais.
+
+5 - Diferença entre SQL e MySQL :
+
+SQL	-                                       MySQL -
+
+É uma linguagem.	                        É um SGBD.
+Permite interagir com bancos de dados.	    Gerencia bancos de dados.
+Possui comandos como SELECT e INSERT.	    Executa esses comandos.
+
+MySQL é uma pessoa que entende portugues e o SQL é o idioma utilizado para conversar com ela.
+
+6 - Como PHP, MySQL e SQL  trabalham juntos?
+
+Sistema de cadastro de veículos : 
+
+1. O usuário acessa uma página desenvolvida em HTML e CSS.
+2. Preenche um formulário com os dados do veículo.
+3. O JavaScript pode validar algumas informações.
+4. O PHP recebe os dados enviados pelo formulário.
+5. O PHP utiliza SQL para enviar comandos ao MySQL.
+6. O MySQL armazena as informações.
+7. O PHP recebe o resultado e apresenta uma resposta ao usuário.
