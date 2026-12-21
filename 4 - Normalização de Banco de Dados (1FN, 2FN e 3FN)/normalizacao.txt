@@ -1,0 +1,38 @@
+
+-- ** 1 ** - Primeira forma normal - 1FN :
+
+ Cada coluna deve armazenar um único valor por registro, sem grupos repetitivos de informações.
+
+ 1FN = Valores atômicos (individuais)
+
+
+-- ** 2 ** - Segunda forma normal - 2FN : 
+
+ A tabela precisa estar na 1FN
+ Todos os atributos que nao fazem parte da chave primaria devem depender da chave primaria inteira, e nçao apenas de parte dela. (Relacionada a chaves primárias compostas)
+
+ 2FN = Dependência da chave inteira 
+
+
+-- ** 3 ** - Terceira forma normal - 3FN :
+
+ A tabela precisa estar na 2FN
+ Os atributos que não fazem parte da chave devem depender diretamente da chave primária, e não de outros atributos que também não sejam chaves
+
+ 3FN = Depender somente da chave, e não de outros atributos.
+
+
+
+-- Comparação :
+
+ Forma normal	    Principal objetivo
+
+ 1FN	            Eliminar grupos repetitivos e valores múltiplos em uma célula.
+ 2FN	            Eliminar dependências parciais de chaves compostas.
+ 3FN	            Eliminar dependências transitivas entre atributos não-chave.
+
+--Uma maneira de memorizar:
+
+ 1FN: cada campo deve ter um valor individual.
+ 2FN: os campos devem depender da chave inteira.
+ 3FN: os campos devem depender diretamente da chave, e não de outros campos.
