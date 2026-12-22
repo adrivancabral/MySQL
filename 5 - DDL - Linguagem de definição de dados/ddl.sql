@@ -34,3 +34,42 @@ SHOW TABLES; -- Exibe as tabelas existentes
 DESCRIBE veiculos; -- Visualiza a estrutura de uma tabela
 
 DESC veiculos; -- Tambem visualiza a estrutura de uma tabela
+
+-- DROP - Excluindo bancos e tabelas :
+
+DROP TABLE veiculos; -- Exclui a tabela veiculos e todos os registros que estavam armazenados nela
+
+DROP DATABASE concessionaria; -- Exclui todo os banco de dados, incluindo tabelas e dados armazenados nelas
+
+DROP TABLE IF EXISTS veiculos; -- Dessa forma se a tabela não existir, o MySQL não apresentará erro.
+
+-- ALTER TABLE - Modificando tabelas : 
+
+ALTER TABLE veiculos  -- Adiciona uma coluna a uma tabela já existente.
+ADD cor VARCHAR(30);
+
+ALTER TABLE veiculos -- Modifica uma coluna da tabela.
+MODIFY marca VARCHAR(100);
+
+ALTER TABLE veiculos -- Modifica o nome de uma coluna preservando os seus dados.
+RENAME COLUMN ano to ano_fabricacao;
+
+ALTER TABLE veiculos -- Exclui uma coluna e também os dados armazenados nela 
+DROP COLUMN cor;
+
+
+
+--  Comando	            Finalidade
+
+--  CREATE DATABASE	    Criar banco de dados
+--  USE	                Selecionar banco
+--  CREATE TABLE	    Criar tabela
+--  SHOW TABLES	        Listar tabelas
+--  DESCRIBE	        Visualizar estrutura
+--  DROP DATABASE	    Excluir banco
+--  DROP TABLE      	Excluir tabela
+--  ALTER TABLE	        Modificar tabela
+--  ADD	                Adicionar coluna
+--  MODIFY	            Modificar coluna
+--  RENAME COLUMN	    Renomear coluna
+--  DROP COLUMN	        Excluir coluna
