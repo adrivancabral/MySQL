@@ -20,3 +20,13 @@ ON veiculos;
 -- Podem deixar operações de UPDATE e DELETE mais lentas, pois os índices também precisam ser atualizados.
 
 -- Por isso, devemos criar índices principalmente nas colunas utilizadas frequentemente em pesquisas, filtros e relacionamentos.
+
+-- indice composto
+
+CREATE INDEX idx_marca_ano
+on veiculos (marca, ano);
+
+SELECT *
+FROM veiculos
+WHERE marca = 'Toyota'
+AND ano <= 2020;
